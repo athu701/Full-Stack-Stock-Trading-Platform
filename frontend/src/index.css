@@ -11,3 +11,39 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-link{
+  margin-left: 40px;
+}
+
+
+.footer-link {
+  color: #6c757d; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #0d6efd; 
+  text-decoration: underline; 
+}
+
+#supportHero{
+  background-color: rgb(56,126,209);
+  color: white;
+  padding-bottom: 2rem;
+}
+
+#supportHero a{
+    color: white;
+}
+
+#supportWrapper{
+  display: flex;
+  justify-content:space-between ;
+  margin: 0 150px;
+}
+
+#colSpace{
+  justify-content:space-between ;  
+}
